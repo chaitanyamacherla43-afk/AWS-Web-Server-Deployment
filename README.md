@@ -5,7 +5,7 @@ Successfully deployed a web server on AWS using Amazon EC2, gaining practical ex
 
 ## Live Project
 
-[View My Live Project](http://18.60.49.37/)
+http://18.60.49.37/
 
 ## Technologies Used
 - Amazon Web Services (AWS)
